@@ -6,11 +6,6 @@ JavaScript Web Engineer | ReactJS | NextJS | NodeJS
 
 My goal is to implement web design and development principles to build stable software. I'm a Frontend Software Engineer, bringing mock-ups to life using JavaScript and having good experience in building Web Applications, managing states and dealing with asynchronous data in ReactJS, and developing backend services (RESTful Api ) with technologies like NodeJS, NextJS. On the frontend Write modern and performant code for projects, work with variety of different libraries such as Tailwindcss, material-Ui, styled components. While not coding, I mostly learn new technologies or eat. Btw I like traveling, enjoying myself with friends and family, playing cricket, watching movies and seasons. Currently Learning Blockchain Technology.
 
-* 🌍  I'm based in Pakistan
-* 🖥️  See my portfolio at [View Website](http://bilalafzaal.vercel.app/)
-* ✉️  You can contact me at [mbilalafzaal07@gmail.com](mailto:mbilalafzaal07@gmail.com)
-* 🧠  I'm learning Blockchain Development
-
 ### Skills
 
 <p align="left">
@@ -39,9 +34,6 @@ My goal is to implement web design and development principles to build stable so
 </p>
 
 
-### Socials
-
-<p align="left"> <a href="https://www.github.com/bc160201983" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/github.svg" width="32" height="32" /></a> <a href="https://www.linkedin.com/in/bilalafzaal" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/linkedin.svg" width="32" height="32" /></a> <a href="https://www.twitter.com/bilalafzaal19" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/twitter.svg" width="32" height="32" /></a></p>
 
 ### Badges
 
